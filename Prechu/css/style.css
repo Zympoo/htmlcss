@@ -1,0 +1,335 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/* Display Flex */
+.d-flex {
+    display: flex;
+}
+
+.d-inline-flex {
+    display: inline-flex;
+}
+
+/* Flex Direction */
+.flex-row {
+    flex-direction: row;
+}
+
+.flex-row-reverse {
+    flex-direction: row-reverse;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-column-reverse {
+    flex-direction: column-reverse;
+}
+
+/* Flex Wrap */
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.flex-nowrap {
+    flex-wrap: nowrap;
+}
+
+.flex-wrap-reverse {
+    flex-wrap: wrap-reverse;
+}
+
+/* Justify Content */
+.justify-content-start {
+    justify-content: flex-start;
+}
+
+.justify-content-end {
+    justify-content: flex-end;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.justify-content-between {
+    justify-content: space-between;
+}
+
+.justify-content-around {
+    justify-content: space-around;
+}
+
+.justify-content-evenly {
+    justify-content: space-evenly;
+}
+
+/* Align Items */
+.align-items-start {
+    align-items: flex-start;
+}
+
+.align-items-end {
+    align-items: flex-end;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.align-items-baseline {
+    align-items: baseline;
+}
+
+.align-items-stretch {
+    align-items: stretch;
+}
+
+/* Align Content */
+.align-content-start {
+    align-content: flex-start;
+}
+
+.align-content-end {
+    align-content: flex-end;
+}
+
+.align-content-center {
+    align-content: center;
+}
+
+.align-content-between {
+    align-content: space-between;
+}
+
+.align-content-around {
+    align-content: space-around;
+}
+
+.align-content-stretch {
+    align-content: stretch;
+}
+
+/* Align Self */
+.align-self-auto {
+    align-self: auto;
+}
+
+.align-self-start {
+    align-self: flex-start;
+}
+
+.align-self-end {
+    align-self: flex-end;
+}
+
+.align-self-center {
+    align-self: center;
+}
+
+.align-self-baseline {
+    align-self: baseline;
+}
+
+.align-self-stretch {
+    align-self: stretch;
+}
+
+/* Order */
+.order-first {
+    order: -1;
+}
+
+.order-last {
+    order: 13;
+}
+
+.order-0 {
+    order: 0;
+}
+
+.order-1 {
+    order: 1;
+}
+
+.order-2 {
+    order: 2;
+}
+
+.order-3 {
+    order: 3;
+}
+
+.order-4 {
+    order: 4;
+}
+
+.order-5 {
+    order: 5;
+}
+
+.order-6 {
+    order: 6;
+}
+
+.order-7 {
+    order: 7;
+}
+
+.order-8 {
+    order: 8;
+}
+
+.order-9 {
+    order: 9;
+}
+
+.order-10 {
+    order: 10;
+}
+
+.order-11 {
+    order: 11;
+}
+
+.order-12 {
+    order: 12;
+}
+
+/* Grow and Shrink */
+.flex-grow-0 {
+    flex-grow: 0;
+}
+
+.flex-grow-1 {
+    flex-grow: 1;
+}
+
+.flex-shrink-0 {
+    flex-shrink: 0;
+}
+
+.flex-shrink-1 {
+    flex-shrink: 1;
+}
+/*Eigen CSS*/
+/*fonts declareren*/
+@font-face {
+    font-family: "myriadpro";
+    src: url("../fonts/MYRIADPRO-REGULAR.woff");
+}
+.f-mp{
+    font-family: "myriadpro";
+}
+@font-face {
+    font-family: "segoewplight";
+    src: url("../fonts/segoe-wp-light.ttf");
+}
+.f-swpl{
+    font-family: "segoewplight";
+}
+@font-face {
+    font-family: "segoewpnormal";
+    src: url("../fonts/SegoeWPN.woff");
+}
+.f-swpn{
+    font-family: "segoewpnormal";
+}
+.fs-1{
+    font-size: 42.35px;
+}
+.fs-2{
+    font-size: 20.35px;
+}
+.fs-3{
+    font-size: 14.35px;
+}
+.fs-4{
+    font-size:26.35px;
+}
+.fs-5{
+    font-size:15.35px;
+}
+.fs-6{
+    font-size:22.35px;
+}
+/*width*/
+.w-100{
+    width: 100%;
+}
+.w-50{
+    width: 50%;
+}
+.w-70{
+    width: 70%;
+}
+/*text*/
+.text-decoration-none{
+    text-decoration: none;
+}
+.list-style-none{
+    list-style: none;
+}
+.text-center{
+    text-align: center;
+}
+/*margin & padding*/
+.mx-auto{
+    margin: 0 auto;
+}
+/*colors*/
+.txtblue{
+    color: #5094f2;
+}
+.txtwhite{
+    color: #fff;
+}
+.bgblue{
+    background-color: #5094f2;
+}
+/*page*/
+body{
+    width:1250px;
+    margin:0 auto;
+}
+/*header*/
+header{
+    padding-top:19.5px;
+    padding-bottom:19.5px;
+}
+/*nav ul li{*/
+/*    border-bottom: 5px solid transparent;*/
+/*    padding-top: 5px;*/
+/*    padding-bottom: 20px;*/
+/*    padding-left: 15px;*/
+/*    padding-right: 15px;*/
+/*}*/
+/*nav ul li:hover{*/
+/*    border-bottom: 5px solid blue;*/
+/*    padding: 5px 15px;*/
+/*}*/
+nav ul li a{
+    border: 5px solid transparent;
+    color:blue;
+    padding-top: 5px;
+    padding-bottom: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+nav ul li a:hover{
+    border: 5px solid blue;
+    border-radius:25%;
+    color:white;
+    background-color:blue;
+    padding-top: 5px;
+    padding-bottom: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+/*hero*/
+#hero{
+    background: url('../img/background_slider.png') no-repeat;
+}

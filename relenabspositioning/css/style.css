@@ -1,0 +1,37 @@
+*{
+    box-sizing: border-box;
+}
+
+#kader{
+    width: 600px;
+    height: 600px;
+    border: 5px solid black;
+    position: relative;
+}
+.blok{
+    width:50px;
+    height:50px;
+    background-color: red;
+    position:absolute;
+}
+#blok1{
+    top:0;
+    left:0;
+
+}
+#blok2{
+    left: 0;
+    bottom: 0;
+}
+#blok3{
+    bottom:0;
+    right:0;
+}
+#blok4{
+    top:0;
+    right:0;
+    background-color:orange;
+    width:100px;
+    height:100px;
+    border: 2px solid blue;
+}
