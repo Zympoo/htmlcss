@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+          name="viewport">
+    <meta content="ie=edge" http-equiv="X-UA-Compatible">
+    <meta content="Tom Vanhoutte" name="author">
+    <title>Novacorp plain css</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+          rel="stylesheet">
+    <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<header>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-xxl">
+            <a class="navbar-brand fw-bold border-0" href="#">NovaCorp</a>
+            <button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"
+                    class="navbar-toggler" data-bs-target="#navbarSupportedContent"
+                    data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-3">
+                    <li class="nav-item">
+                        <a class="nav-link link-dark" href="diensten.html">Diensten</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link link-dark" href="#">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link link-dark" href="#">Prijzen</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link link-dark" href="#">Reviews</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link link-dark" href="#">Contact</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <button class="btn btn-primary ms-lg-3" type="submit">Vraag demo</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+    <div style="background:linear-gradient(to bottom, #f8f9fe,#ffffff);">
+        <div class="container-xxl">
+            <section class="py-5" id="hero">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <span class="rounded-pill badge bg-primary-subtle text-primary-emphasis border border-primary-subtle">Klasoefening &bull; Bootstrap 5</span>
+                        <h1>Bouw een strakke corporate one-pager van nul</h1>
+                        <p class="fs-5 text-secondary">Gebruik dit skelet als basis: semantische secties, responsive
+                            grid,
+                            herbruikbare componenten en nette typografie. Vervang content met jouw case</p>
+                        <div class="text-center text-lg-start mt-3">
+                            <a href=""  class="text-decoration-none">
+                                <button class="btn btn-primary btn-lg border border-3 border-white">Bekijk plannen
+                                </button>
+                            </a>
+                            <a href="">
+                                <button class="btn btn-outline-secondary btn-lg">Wat zit er in?</button>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <img alt="team werkt aan project"
+                             class="img-fluid shadow-lg rounded-4 border border-5 border-white"
+                             src="img/programmeurs.jpg">
+                    </div>
+                </div>
+            </section>
+            <section id="whatwedo">
+                <div class="text-center">
+                    <h2>Wat we doen</h2>
+                    <p>kies 3 blokken en omschrijf jouw diensten</p>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                            <h3 class="fw-normal fs-5 pt-2">Snelle Websites</h3>
+                            <p class="my-3">Lichtgewicht thema, geoptimaliseerde assets, topscores in PageSpeed</p>
+                            <a class="link-primary text-decoration-none" href="">Meer weten</a>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                            <h3 class="fw-normal fs-5 pt-2">Snelle Websites</h3>
+                            <p class="my-3">Lichtgewicht thema, geoptimaliseerde assets, topscores in PageSpeed</p>
+                            <a class="link-primary text-decoration-none" href="">Meer weten</a>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                            <h3 class="fw-normal fs-5 pt-2">Snelle Websites</h3>
+                            <p class="my-3">Lichtgewicht thema, geoptimaliseerde assets, topscores in PageSpeed</p>
+                            <a class="link-primary text-decoration-none" href="">Meer weten</a>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                            <h3 class="fw-normal fs-5 pt-2">Snelle Websites</h3>
+                            <p class="my-3">Lichtgewicht thema, geoptimaliseerde assets, topscores in PageSpeed</p>
+                            <a class="link-primary text-decoration-none" href="">Meer weten</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section id="whatwedo2">
+                <div class="text-center">
+                    <h2>Wat we doen</h2>
+                    <p>kies 3 blokken en omschrijf jouw diensten</p>
+                </div>
+                <div class="row row-cols-1 row-cols-lg-4 g-4">
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                            <h3 class="fw-normal fs-5 pt-2">Snelle Websites</h3>
+                            <p class="my-3">Lichtgewicht thema, geoptimaliseerde assets, topscores in PageSpeed</p>
+                            <a class="link-primary text-decoration-none" href="">Meer weten</a>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                            <h3 class="fw-normal fs-5 pt-2">Snelle Websites</h3>
+                            <p class="my-3">Lichtgewicht thema, geoptimaliseerde assets, topscores in PageSpeed</p>
+                            <a class="link-primary text-decoration-none" href="">Meer weten</a>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                            <h3 class="fw-normal fs-5 pt-2">Snelle Websites</h3>
+                            <p class="my-3">Lichtgewicht thema, geoptimaliseerde assets, topscores in PageSpeed</p>
+                            <a class="link-primary text-decoration-none" href="">Meer weten</a>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                            <h3 class="fw-normal fs-5 pt-2">Snelle Websites</h3>
+                            <p class="my-3">Lichtgewicht thema, geoptimaliseerde assets, topscores in PageSpeed</p>
+                            <a class="link-primary text-decoration-none" href="">Meer weten</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </div>
+    <section id="componenten">
+        <div class="container-xxl">
+            <div class="row">
+                <div class="col-lg-6">
+                    <h2 class="fs-1">Component-gedreven opbouw</h2>
+                    <div class="d-flex align-items-center gap-3 py-3">
+                        <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                        <div>
+                            <h3>Herbruikbare kaarten</h3>
+                            <p>Cards met iconent titels en links</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3">
+                        <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                        <div>
+                            <h3>Herbruikbare kaarten</h3>
+                            <p>Cards met iconent titels en links</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3">
+                        <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                        <div>
+                            <h3>Herbruikbare kaarten</h3>
+                            <p>Cards met iconent titels en links</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img alt="team werkt aan project" class="img-fluid shadow-lg rounded-4 border border-5 border-white"
+                         src="img/phone.png">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="componenten2">
+        <div class="container-xxl">
+            <div class="row row-cols-1 row-cols-lg-2">
+                <div class="col order-2 order-lg-1">
+                    <h2 class="fs-1">Component-gedreven opbouw</h2>
+                    <div class="d-flex align-items-center gap-3 py-3">
+                        <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                        <div>
+                            <h3>Herbruikbare kaarten</h3>
+                            <p>Cards met iconent titels en links</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3">
+                        <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                        <div>
+                            <h3>Herbruikbare kaarten</h3>
+                            <p>Cards met iconent titels en links</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 py-3">
+                        <div class="bg-primary-subtle rounded-3 mb-3" style="width:75px; height:75px;"></div>
+                        <div>
+                            <h3>Herbruikbare kaarten</h3>
+                            <p>Cards met iconent titels en links</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col order-1 order-lg-2">
+                    <img alt="team werkt aan project" class="img-fluid shadow-lg rounded-4 border border-5 border-white"
+                         src="img/phone.png">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="prijzen">
+        <div class="container-xxl">
+            <div class="text-center">
+                <h2>Eenvoudige prijzen</h2>
+                <p>Drie duidelijke pakketten. Pas copy en features aan je case aan.</p>
+            </div>
+            <div class="row row-cols-1 row-cols-lg-3">
+                <div class="col">
+                    <div class="shadow-sm border rounded-1 p-3">
+                        <h3 class="fs-6 text-secondary text-uppercase">starter</h3>
+                        <p class="fs-6 fw-semibold text-secondary"><span class="fs-4 fw-bold text-black">€29</span>
+                            /maand</p>
+                        <ul class="list-unstyled">
+                            <li>
+                                1 website.
+                            </li>
+                            <li>
+                                Basis support.
+                            </li>
+                            <li>
+                                E-mail support.
+                            </li>
+                        </ul>
+                        <a class="d-block text-center btn btn-outline-primary" href="">Kies starter</a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="shadow-sm border rounded-1 p-3">
+                        <h3 class="fs-6 text-secondary text-uppercase">groei</h3>
+                        <p class="fs-6 fw-semibold text-secondary"><span class="fs-4 fw-bold text-black">€49</span>
+                            /maand</p>
+                        <ul class="list-unstyled">
+                            <li>
+                                3 websites.
+                            </li>
+                            <li>
+                                Prioritaire support.
+                            </li>
+                            <li>
+                                Analytics dashboard.
+                            </li>
+                        </ul>
+                        <a class="d-block text-center btn btn-outline-primary" href="">Meest gekozen</a>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="shadow-sm border rounded-1 p-3">
+                        <h3 class="fs-6 text-secondary text-uppercase">pro</h3>
+                        <p class="fs-6 fw-semibold text-secondary"><span class="fs-4 fw-bold text-black">€99</span>
+                            /maand</p>
+                        <ul class="list-unstyled">
+                            <li>
+                                Onbeperkte websites.
+                            </li>
+                            <li>
+                                Dedicated account.
+                            </li>
+                            <li>
+                                A/B testing.
+                            </li>
+                        </ul>
+                        <a class="d-block text-center btn btn-outline-primary" href="">Kies pro</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="reviews" style="background:#f4f4f4">
+        <div class="container-xxl">
+            <div>
+                <div class="text-center">
+                    <h2>Wat we doen</h2>
+                    <p>kies 3 blokken en omschrijf jouw diensten</p>
+                </div>
+                <div class="row row-cols-1 row-cols-lg-3">
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="d-flex align-items-center">
+                                <div>
+                                    <img alt="" class="rounded-pill me-3" src="img/sarah.jpg"
+                                         style="width:100px;height:100px;">
+                                </div>
+                                <div>
+                                    <h3 class="fw-semibold fs-5 pt-2">Sarah</h3>
+                                    <p>Marketing lead</p>
+                                </div>
+
+                            </div>
+                            <p class="my-3">"Supersnelle setup, duidelijke componenten en schone codebasis. Ideaal als
+                                startpunt"</p>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="d-flex align-items-center">
+                                <div>
+                                    <img alt="" class="rounded-pill me-3" src="img/jonas.jpg"
+                                         style="width:100px;height:100px;">
+                                </div>
+                                <div>
+                                    <h3 class="fw-semibold fs-5 pt-2">Jonas</h3>
+                                    <p>Zaakvoerder</p>
+                                </div>
+
+                            </div>
+                            <p class="my-3">"Bootstrap 5 zonder ballast, precies goed voor een one-pager demo in de
+                                klas."</p>
+                        </div>
+                    </article>
+                    <article class="col">
+                        <div class="border rounded-3 p-4 shadow-sm mb-4">
+                            <div class="d-flex align-items-center">
+                                <div>
+                                    <img alt="" class="rounded-pill me-3" src="img/ana.jpg"
+                                         style="width:100px;height:100px;">
+                                </div>
+                                <div>
+                                    <h3 class="fw-semibold fs-5 pt-2">Ana</h3>
+                                    <p>Productmanager</p>
+                                </div>
+
+                            </div>
+                            <p class="my-3">"Mooie basis om themakleuren, iconen en copy te vervangen door eigen
+                                case."</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="white border-bottom p-5 border-1 border-secondary-subtle" id="form">
+        <div class="container-xxl">
+            <div class="row row-cols-1 row-cols-lg-2">
+                <div class="col">
+                    <h2 class="fs-1">Klaar om te starten?</h2>
+                    <p>Vervang dit formulier door jouw endpoint of gebruik een service zoals Formspree.</p>
+                    <form action="" class="shadow-sm border p-3 rounded-1">
+                        <div class="row row-cols-1 row-cols-lg-2">
+                            <div class="col d-flex flex-column">
+                                <label for="naam">Naam </label>
+                                <input id="naam" name="naam" required="" type="text" value="Voornaam Familienaam">
+                            </div>
+                            <div class="col d-flex flex-column">
+                                <label for="e-mail">E-mail </label>
+                                <input id="e-mail" name="e-mail" required="" type="text" value="jij@voorbeeld.be">
+                            </div>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <label for="bericht">Bericht</label>
+                            <textarea cols="50" id="bericht" name="bericht" rows="10"></textarea>
+                        </div>
+                        <input class="btn btn-outline-primary" type="submit" value="Verstuur">
+                    </form>
+                </div>
+                <div class="col d-flex justify-content-center align-items-center">
+                    <div class="border rounded-1 p-4 shadow-sm mb-4">
+                        <h3>Contact</h3>
+                        <ul class="list-unstyled">
+                            <li>
+                                Adres
+                            </li>
+                            <li>
+                                Markt 1, 8820 Torhout
+                            </li>
+                            <li>
+                                <span class="fw-bold">T</span> +32 123 45 67 89
+                            </li>
+                            <li>
+                                <span class="fw-bold">E</span> info@novacorp.be
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <section class="pt-3 text-center">
+        <p>&copy;2025 Novacorp Bootstrap</p>
+    </section>
+</footer>
+<script crossorigin="anonymous"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
